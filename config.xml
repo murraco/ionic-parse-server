@@ -2,7 +2,7 @@
 <widget id="io.ionic.starter" version="0.0.1" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
     <name>Ionic Parse Server</name>
     <description>Clean and simple Ionic Parse Server Starter.</description>
-    <author email="mauriurraco@gmail.com" href="https://murraco.github.io">Mauricio Urraco</author>
+    <author href="https://murraco.github.io">Mauricio Urraco</author>
     <content src="index.html" />
     <access origin="*" />
     <allow-navigation href="http://ionic.local/*" />
