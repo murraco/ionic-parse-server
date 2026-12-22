@@ -34,7 +34,7 @@ Some of its advantages are:
 
 ### Parse Server
 
-**Parse Server** is an open source version of the Parse backend that can be deployed to any infrastructure that can run `Node.js`. It works with the Express web application framework and can be added to existing web applications, or run by itself. Its repository on [GitHub](https://github.com/parse-community/parse-server) is very active with ~165 contributors and ~14K stars so even if you didn't use the hosted Parse platform before, its open source version is a wise choice if you need to build a backend for your mobile app or your clients' apps.
+**Parse Server** is an open source version of the Parse backend that can be deployed to any infrastructure that can run `Node.js`. It works with the Express web application framework and can be added to existing web applications, or run by itself. Its repository on [GitHub](https://github.com/parse-community/parse-server) is very active, so even if you didn't use the hosted Parse platform before, its open source version is a wise choice if you need to build a backend for your mobile app or your clients' apps.
 
 Parse offers a backend to store data, push notifications, social media integration for your app etc. The features provided tend to be helpful in prototyping quickly.
 
