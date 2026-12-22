@@ -8,7 +8,7 @@ A simple starter for integrating Ionic 3, Angular 4+ and Parse Server. It provid
 ## Stack
 
 ![](https://img.shields.io/badge/ionic_3-✓-blue.svg)
-![](https://img.shields.io/badge/angular_2+-✓-blue.svg)
+![](https://img.shields.io/badge/angular_4+-✓-blue.svg)
 ![](https://img.shields.io/badge/parse_server-✓-blue.svg)
 
 ## Screenshots
