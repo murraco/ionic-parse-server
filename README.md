@@ -48,7 +48,7 @@ Parse offer a backend to store data, push notifications, social media integratio
 
 ## File structure
 
-```
+```text
 ionic-parse-server/
 │
 ├── resources/
@@ -131,13 +131,13 @@ ionic-parse-server/
 
 1. Install Ionic
 
-  ```
+  ```bash
   $ npm install -g ionic cordova
   ```
   
 2. Install and run Parse Server
 
-  ```
+  ```bash
   $ npm install -g parse-server mongodb-runner
   $ mongodb-runner start
   $ parse-server --appId APPLICATION_ID --masterKey MASTER_KEY --databaseURI mongodb://localhost/test
@@ -147,25 +147,25 @@ ionic-parse-server/
 
 3. Fork this repository and clone it
   
-  ```
+  ```bash
   $ git clone https://github.com/<your-user>/ionic-parse-server
   ```
   
 4. Navigate into the folder  
 
-  ```
+  ```bash
   $ cd ionic-parse-server
   ```
   
 5. Install NPM dependencies
 
-  ```
+  ```bash
   $ npm install
   ```
   
 6. Run the project
 
-  ```
+  ```bash
   $ ionic serve
   ```
   
@@ -175,13 +175,13 @@ ionic-parse-server/
 
 1. Go to the project directory:
 
-```
+```bash
 cd my-project
 ```
 
 2. Install Parse SDK by running the following command
 
-```
+```bash
 npm install parse --save
 ```
 
