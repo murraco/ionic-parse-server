@@ -14,8 +14,8 @@ A simple starter for integrating Ionic 3, Angular 4+ and Parse Server. It provid
 ## Screenshots
 
 <p align="center">
-  <img src="https://github.com/murraco/ionic-parse-server/blob/master/signin.png" width="40%" alt="Sign in screen" />
-  <img src="https://github.com/murraco/ionic-parse-server/blob/master/home.png" width="40%" alt="Home screen" />
+  <img src="signin.png" width="40%" alt="Sign in screen" />
+  <img src="home.png" width="40%" alt="Home screen" />
 </p>
 
 ## Introduction
