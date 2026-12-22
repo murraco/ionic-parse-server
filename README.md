@@ -1,9 +1,7 @@
-> **Archived.** This stack is EOL (Ionic 3 / Cordova / Angular 4-era) and the repo no longer
-> builds — dependency versions in `package.json` are mutually incompatible. For a current
-> starter, look at [Ionic 8 + Capacitor](https://ionicframework.com/docs); Parse Server
-> itself is still actively maintained, just not this integration.
-
 # Ionic Parse Server
+
+> [!NOTE]
+> Archived and read-only. Written for Ionic 3, Cordova and Angular 4; it no longer builds because the dependency versions in `package.json` are mutually incompatible.
 
 A simple starter for integrating Ionic 3, Angular 4+ and Parse Server. It provides a small PoC (Proof of Concept) app for adding/removing scores and uses signin/signout based on Parse Server. You can just use it as the foundation for your next big app.
 
