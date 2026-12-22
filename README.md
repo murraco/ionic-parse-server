@@ -212,19 +212,6 @@ private parseInitialize() {
 ```
 **That's all!** Just create a provider, import Parse and start writing code
 
-## Contribution
-
-- Report issues
-- Open pull request with improvements
-- Spread the word
-- Reach out to me directly at <mauriurraco@gmail.com>
-
 ## License
 
 Released under the [MIT License](LICENSE).
-
-## Support
-
-If this project helped you, consider buying me a coffee ☕️
-
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/murraco)
