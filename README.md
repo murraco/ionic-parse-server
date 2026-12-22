@@ -114,17 +114,17 @@ ionic-parse-server/
 ├── typings/
 │    └── cordova-typings.d.ts
 │
-├── .editorconfig                 * Defines coding styles between editors
-├── .gitignore                    * Example git ignore file
-├── config.xml                    * Cordova configuration file
-├── ionic.config.json             * Ionic configuration file
-├── LICENSE                       * MIT License
-├── package.json                  * Defines our JavaScript dependencies
-├── package-lock.json             * Defines our exact JavaScript dependencies tree
-├── README.md                     * This file
-├── tsconfig.json                 * Defines the root files and the compiler options
+├── .editorconfig                 # Defines coding styles between editors
+├── .gitignore                    # Example git ignore file
+├── config.xml                    # Cordova configuration file
+├── ionic.config.json             # Ionic configuration file
+├── LICENSE                       # MIT License
+├── package.json                  # Defines our JavaScript dependencies
+├── package-lock.json             # Defines our exact JavaScript dependencies tree
+├── README.md                     # This file
+├── tsconfig.json                 # Defines the root files and the compiler options
 ├── tslint.json
-└── *.png                         * Images for the README.md
+└── *.png                         # Images for the README.md
 ```
 
 ## Quick start
