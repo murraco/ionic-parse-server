@@ -34,15 +34,15 @@ Some of its advantages are:
 
 ### Parse Server
 
-**Parse Server** is an open source version of the Parse backend that can be deployed to any infrastructure that can run `Node.js`. It works with the Express web application framework and can be added to existing web applications, or run by itself. Its repository on [Github](https://github.com/parse-community/parse-server) is very active with ~165 contributors and ~14K stars so even if you didn't use the hosted Parse platform before, its open source version is a wise choice if you need to build a backend for you mobile app or your clients apps.
+**Parse Server** is an open source version of the Parse backend that can be deployed to any infrastructure that can run `Node.js`. It works with the Express web application framework and can be added to existing web applications, or run by itself. Its repository on [GitHub](https://github.com/parse-community/parse-server) is very active with ~165 contributors and ~14K stars so even if you didn't use the hosted Parse platform before, its open source version is a wise choice if you need to build a backend for your mobile app or your clients' apps.
 
-Parse offer a backend to store data, push notifications, social media integration for your app etc. The features provided tend to be helpful in prototyping quickly.
+Parse offers a backend to store data, push notifications, social media integration for your app etc. The features provided tend to be helpful in prototyping quickly.
 
 - **General Purpose**: Open Source
 - **Hosting**: Self-hosting or Parse Server Hosting providers. Supports local testing and development
 - **Custom Code**: Supported via Cloud Code
-- **Database**: Mongo DB
-- **Push**: Support push notifications for Android, iOS. Also users can manage Push Notifications campaigns
+- **Database**: MongoDB
+- **Push**: Supports push notifications for Android and iOS. Also users can manage Push Notifications campaigns
 - **Storage**: No restricted time limits and no file storage restrictions. Control over backup, restore and database indexes
 - **Ideal for**: General purpose applications
 
@@ -143,7 +143,7 @@ ionic-parse-server/
   $ parse-server --appId APPLICATION_ID --masterKey MASTER_KEY --databaseURI mongodb://localhost/test
   ```
   
-  > You can use any arbitrary string as your application id and master key. These will be used by your clients to authenticate with the Parse Server. The application id and the parse url can be changed in `src/app/app.constant.ts`.
+  > You can use any arbitrary string as your application id and master key. These will be used by your clients to authenticate with the Parse Server. The application id and the Parse URL can be changed in `src/app/app.constant.ts`.
 
 3. Fork this repository and clone it
   
