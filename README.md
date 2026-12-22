@@ -51,19 +51,25 @@ Parse offers a backend to store data, push notifications, social media integrati
 ```text
 ionic-parse-server/
 │
-├── resources/
+├── .sourcemaps/
+│   └── main.js.map
+│
+├── resources/                    # Icons and splash screens
 │
 ├── src/
 │   ├── app/
-│   │   ├── app.constant.ts
 │   │   ├── app.component.ts
+│   │   ├── app.constant.ts
 │   │   ├── app.module.ts
-│   │   ├── app.template.html
+│   │   ├── app.scss
 │   │   └── main.ts
 │   │
 │   ├── assets/
-│   │   └── icon/
-│   │       └── favicon.ico
+│   │   ├── icon/
+│   │   │   └── favicon.ico
+│   │   └── images/
+│   │       ├── logo.png
+│   │       └── placeholder.png
 │   │
 │   ├── pages/
 │   │   ├── about/
@@ -71,53 +77,52 @@ ionic-parse-server/
 │   │   │   ├── about.ts
 │   │   │   └── about.scss
 │   │   │
-│   │   ├── account/
-│   │   │   ├── account.html
-│   │   │   ├── account.ts
-│   │   │   └── account.scss
-│   │   │
-│   │   │── contact/
+│   │   ├── contact/
 │   │   │   ├── contact.html
 │   │   │   ├── contact.ts
 │   │   │   └── contact.scss
 │   │   │
-│   │   │── home/
+│   │   ├── home/
 │   │   │   ├── home.html
 │   │   │   ├── home.ts
 │   │   │   └── home.scss
 │   │   │
-│   │   │── signin/
+│   │   ├── signin/
 │   │   │   ├── signin.html
 │   │   │   ├── signin.ts
 │   │   │   └── signin.scss
 │   │   │
 │   │   ├── signup/
 │   │   │   ├── signup.html
-│   │   │   └── signup.ts
+│   │   │   ├── signup.ts
+│   │   │   └── signup.scss
 │   │   │
 │   │   └── tabs/
 │   │       ├── tabs.html
 │   │       └── tabs.ts
 │   │
 │   ├── providers/
-│   │   │── auth/
+│   │   ├── auth/
 │   │   │   └── auth.ts
-│   │   │
 │   │   └── parse/
 │   │       └── parse.ts
 │   │
 │   ├── theme/
 │   │   └── variables.scss
 │   │
-│   └── index.html
+│   ├── declarations.d.ts
+│   ├── index.html
+│   ├── manifest.json
+│   └── service-worker.js
 │
 ├── typings/
-│    └── cordova-typings.d.ts
+│   └── cordova-typings.d.ts
 │
 ├── .editorconfig                 # Defines coding styles between editors
 ├── .gitignore                    # Example git ignore file
 ├── config.xml                    # Cordova configuration file
 ├── ionic.config.json             # Ionic configuration file
+├── ionic.project                 # Ionic project name
 ├── LICENSE                       # MIT License
 ├── package.json                  # Defines our JavaScript dependencies
 ├── package-lock.json             # Defines our exact JavaScript dependencies tree
